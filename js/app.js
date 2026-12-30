@@ -215,7 +215,7 @@
 
     function wrong() {
       attempts++;
-      const list = cfg.password.wrongMessages || ["مش دي كلمة السر."];
+      const list = cfg.password.wrongMessages || ["هادي مو كلمة السر."];
       msg.textContent = list[(attempts - 1) % list.length];
       msg.classList.remove("is-error");
       void msg.offsetWidth;
@@ -258,7 +258,7 @@
       if (unlocked) return;
       const value = (input.value || "").trim().toLowerCase();
       if (!value) {
-        msg.textContent = "اكتب أي حاجة يا أدهم… بس متسيبش الخانة فاضية 😅";
+        msg.textContent = "اكتب أي شي يا أدهم… بس ما تتركش الخانة فاضية 😅";
         input.focus();
         return;
       }
@@ -751,7 +751,7 @@
 
     video.addEventListener("error", () => {
       const hint = $(".video__hint");
-      if (hint) hint.textContent = "الفيديو مش متاح دلوقتي… جرّب تاني بعد شوية ❤️";
+      if (hint) hint.textContent = "الفيديو مو متاح هلّق… جرّب تاني بعد شوي ❤️";
     });
   }
 
@@ -765,7 +765,7 @@
     host.innerHTML = items
       .map(
         (m, i) => `
-      <button class="polaroid" type="button" data-memory="${i}" aria-label="${esc(cfg.ui.openMemory)}: ${esc(m.title)} ${esc(ui.fmtDate(m.date))} ${esc(m.caption)}">
+      <button class="polaroid" type="button" data-memory="${i}" aria-label="${esc(cfg.ui.openMemory)}: ${esc(m.title)} ${esc(m.caption)}">
         <span class="polaroid__clip" aria-hidden="true"></span>
         <span class="polaroid__frame">
           <span class="polaroid__photo">
@@ -773,7 +773,6 @@
           </span>
           <span class="polaroid__caption">
             <strong>${esc(m.title)}</strong>
-            <small>${esc(ui.fmtDate(m.date))}</small>
             <em>${esc(m.caption)}</em>
           </span>
         </span>
@@ -792,7 +791,6 @@
     const modal = $("#memoryModal");
     const closeBtn = $("#memoryClose");
     const img = $("#memoryImg");
-    const dateEl = $("#memoryDate");
     const titleEl = $("#memoryTitle");
     const captionEl = $("#memoryCaption");
     const storyEl = $("#memoryStory");
@@ -808,7 +806,6 @@
       lastFocusedMemory = btn;
       img.src = m.image;
       img.alt = m.alt || m.title;
-      dateEl.textContent = ui.fmtDate(m.date);
       titleEl.textContent = m.title;
       captionEl.textContent = m.caption;
       storyEl.textContent = m.story;
@@ -856,7 +853,6 @@
           </button>
           <div class="station__card">
             <button class="station__summary" type="button" aria-expanded="false" aria-controls="${controlId}">
-              <span class="station__date">${esc(ui.fmtDate(s.date))}</span>
               <h3>${esc(s.title)}</h3>
               <p>${esc(s.summary)}</p>
               <span class="station__plus" aria-hidden="true">+</span>
@@ -1067,14 +1063,14 @@
     const messages =
       cfg.teddy.messages && cfg.teddy.messages.length
         ? cfg.teddy.messages
-        : [cfg.teddy.message || "أنا مش غيران… خلّيني معاك ❤️"];
+        : [cfg.teddy.message || "أنا مو غيران… خلّيني معاك ❤️"];
     let index = 0;
 
     btn.addEventListener("click", () => {
       msg.textContent = messages[index % messages.length];
       index++;
       wrap.classList.add("is-talking");
-      hint.textContent = "دوس تاني… عنده كلام كتير 😄";
+      hint.textContent = "اضغط تاني… عنده كلام كتير 😄";
       fx.burstAt(btn, 16, 1);
     });
   }
