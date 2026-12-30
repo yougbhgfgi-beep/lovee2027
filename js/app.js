@@ -769,7 +769,7 @@
         <span class="polaroid__clip" aria-hidden="true"></span>
         <span class="polaroid__frame">
           <span class="polaroid__photo">
-            <img src="${esc(m.image)}" alt="${esc(m.alt || m.title)}" loading="lazy" decoding="async" />
+            <img src="${esc(m.image)}" alt="${esc(m.alt || m.title)}" loading="eager" decoding="async" />
           </span>
           <span class="polaroid__caption">
             <strong>${esc(m.title)}</strong>
