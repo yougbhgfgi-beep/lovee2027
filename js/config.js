@@ -208,7 +208,7 @@ window.CONFIG = {
   /* ---------- لعبة الحب ---------- */
   quiz: {
     kicker: "LOVE QUIZ",
-    title: "قدّ إيه بتعرفيني؟",
+    title: "قدّ إيه بتعرفني؟",
     lede: "خمس أسئلة صغيرة… ومفاجأة على قد قلبك.",
     questionLabel: "سؤال",
     ofLabel: "من",
