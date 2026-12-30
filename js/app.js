@@ -258,7 +258,7 @@
       if (unlocked) return;
       const value = (input.value || "").trim().toLowerCase();
       if (!value) {
-        msg.textContent = "اكتب أي شي يا أدهم… بس ما تتركش الخانة فاضية 😅";
+        msg.textContent = "اكتب أي شي يا أدهم… بس ما تترك الخانة فاضية 😅";
         input.focus();
         return;
       }
